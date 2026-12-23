@@ -75,9 +75,7 @@ The classification notebook was written for Google Colab with a GPU, and reads t
 - The notebook does not check whether scans of the same patient appear in both the training and test sets. If they do, the accuracy is higher than it would be on new patients.
 - This is a student project, not a medical device, and must not be used for diagnosis.
 
-## Credits
 
-The cropping, data loading, augmentation, model and learning-curve code follows [Brain-Tumor-MRI-Classification](https://github.com/masoudnick/Brain-Tumor-MRI-Classification) by Masoud Nickparvar, who also published the dataset.
 
 ## Licence
 
