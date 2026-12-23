@@ -1,0 +1,12 @@
+# Python 3.9 to 3.11. The notebook uses the Keras 2 API, so TensorFlow stays below 2.16.
+tensorflow>=2.12,<2.16
+numpy<2
+opencv-python<4.12
+imutils
+scikit-learn
+scipy
+pandas
+matplotlib
+seaborn
+Pillow
+tqdm

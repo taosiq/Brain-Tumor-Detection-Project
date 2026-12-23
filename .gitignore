@@ -1,0 +1,18 @@
+# Dataset and generated images
+brain_tumour/
+preview_2/
+
+# Trained models
+*.h5
+*.hdf5
+*.keras
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
